@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Portofolio Adam Salasa</title>
+<link rel="artifact-thumbnail" href="pratinjau.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adam Salasa, Data Analyst">
+<meta property="og:description" content="Portofolio interaktif: deteksi kecurangan transaksi dan analisis curah hujan.">
+<meta property="og:url" content="https://adamsalasa2-source.github.io/">
+<meta property="og:image" content="https://adamsalasa2-source.github.io/pratinjau.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Adam Salasa, portofolio data analyst">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Situs portofolio pribadi Adam Salasa, data analyst lulusan Sains Data. Berisi jaringan saraf 3D yang bisa diputar, proyek deteksi kecurangan transaksi dengan grafik 3D interaktif, pengalaman magang mengolah data curah hujan, organisasi, keahlian, pendidikan, dan tombol unduh CV. Tampilan hitam dan putih dengan aksen ungu muda dan oranye. Portfolio website, personal site, CV online.">
+<meta name="description" content="Portofolio Adam Salasa, data analyst lulusan S1 Sains Data.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400..700&display=swap">
+<style>
+:root{--ink:#0b0b0b;--lilac:#c3b1ff;--hot:#ff5a2b;--violet:#5a3fd6;--rust:#c93a0e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:18px/1.55 "Familjen Grotesk","Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+h1,h2,.num,.mm b{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400}
+h1,h2{line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(56px,7.7vw,112px);line-height:.95}
+h2{font-size:clamp(30px,4.2vw,52px)}
+h3{font-size:23px;line-height:1.25;font-weight:700}
+p{max-width:66ch;text-wrap:pretty}
+dd{text-wrap:pretty}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--hot);color:var(--ink)}
+html{scrollbar-color:var(--ink) #fff;accent-color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.night :focus-visible,footer :focus-visible{outline-color:#fff}
+.in{width:min(1180px,100% - 40px);margin-inline:auto}
+.band{padding-block:clamp(56px,7vw,100px)}
+nav{position:sticky;top:12px;z-index:5;width:max-content;max-width:calc(100% - 24px);margin:12px auto -62px;display:flex;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:2px}
+nav a{padding:9px clamp(11px,2vw,20px);border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;line-height:26px;color:inherit;transition:background .2s}
+nav a:hover{background:var(--lilac)}nav a[aria-current]{background:var(--ink);color:#fff}
+.hero{background:var(--lilac);padding-top:84px}
+.top{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:12px 32px;align-items:center;padding-bottom:36px}
+.say{display:grid;gap:20px}
+.say img{width:clamp(150px,15vw,196px)}
+.say p{font-size:clamp(18px,1.8vw,22px);line-height:1.45;max-width:34ch}
+.btn{justify-self:start;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:99px;transition:background .2s,color .2s}
+.btn:hover{background:var(--hot);color:var(--ink)}
+.net{display:grid;gap:10px}.net .view{height:clamp(300px,42vw,500px)}
+.acts{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}.acts small{flex-basis:100%;font-size:16px}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.line:hover{background:var(--hot);color:var(--ink);box-shadow:none}footer .btn.line{background:none;color:#fff}footer .btn.line:hover{color:var(--ink)}
+.layers{display:flex;gap:6px;justify-content:center}
+.layers button{width:46px;height:44px;border:2px solid var(--ink);background:none;border-radius:10px;font-weight:700;padding:0}
+.layers button:hover{background:#fff}.layers button[aria-pressed=true]{background:var(--ink);color:#fff}
+.net p{text-align:center;margin-inline:auto;font-size:16px;line-height:1.45;min-height:3.9em;max-width:52ch}
+.stop{justify-self:center;background:none;border:0;text-decoration:underline;text-underline-offset:4px;min-height:44px;font-size:15px}
+.night{background:var(--ink);color:#fff}
+.lead{display:grid;gap:18px;margin-bottom:28px}
+.lab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cube{height:clamp(300px,40vw,480px)}
+#dots{display:none;grid-template-columns:repeat(30,minmax(0,1fr));gap:4px}
+#dots i{aspect-ratio:1;border-radius:50%;background:var(--lilac)}#dots i.x{background:var(--hot)}
+.flat #dots{display:grid}.flat .view{display:none}
+.cap{margin-top:14px;font-size:15px}
+.read{display:grid;gap:20px}
+.num{font-size:clamp(42px,4.8vw,62px);line-height:1.05;display:block;font-variant-numeric:tabular-nums}
+.night .ok .num{color:var(--lilac)}.no .num{color:var(--hot)}
+label{font-weight:700;display:block}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--lilac);cursor:pointer}
+.ends{display:flex;justify-content:space-between;gap:16px;font-size:15px;line-height:1.35}.ends span:last-child{text-align:right}
+.note{border-top:1px solid #ffffff40;padding-top:16px;font-size:16px;min-height:7em}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.stack{display:grid;gap:20px}
+.tilt{perspective:1000px}
+.tilt img{width:100%;border-radius:18px;box-shadow:0 24px 50px #0b0b0b40;transform:rotateX(4deg) rotateY(-12deg)}
+.bars{display:grid;gap:12px;margin-top:6px}
+.bars div{display:grid;grid-template-columns:44px minmax(0,1fr) 64px;gap:12px;align-items:center;font-weight:600}
+.bars i{display:block;height:22px;background:var(--hot);border-radius:0 6px 6px 0;transform-origin:0 50%}
+.bars b{text-align:right;font-variant-numeric:tabular-nums}
+.small{font-size:15px;line-height:1.5}
+.rain{background:var(--hot);position:relative;overflow:hidden}
+.rain .view{height:clamp(290px,40vw,470px);margin-block:0 12px}
+.rain .lead{margin-bottom:0}
+#bln{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+#bln button{height:44px;padding:0;border:2px solid var(--ink);background:none;border-radius:10px;font-weight:700;font-size:16px}
+#bln button:hover{background:#fff}#bln button[aria-pressed=true]{background:var(--lilac)}
+.mm{display:grid;grid-template-columns:.7fr 1fr 1fr;gap:16px 32px;align-items:end;margin-block:24px 44px}
+section{overflow-x:clip}.mm .num{font-size:clamp(25px,4.4vw,54px);white-space:nowrap}
+.mm b{font-size:clamp(28px,3vw,38px);line-height:1}.src{margin-top:28px}.flat .mm{margin-top:28px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);padding:0;list-style:none}
+.steps li{display:grid;gap:8px;align-content:start}.steps li{border-top:2px solid var(--ink);padding-top:16px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,80px)}
+#ball{position:relative;height:clamp(320px,36vw,400px);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;overflow:hidden}
+#ball span{position:absolute;left:50%;top:50%;font-weight:700;font-size:22px;white-space:nowrap;will-change:transform}
+.row{border-top:2px solid var(--ink);padding-block:18px;display:grid;gap:4px}
+.row dt{font-weight:700;font-size:19px}
+dl{margin-top:26px}.yr{white-space:nowrap}
+footer{background:var(--ink);color:#fff}footer h2{font-size:clamp(38px,7vw,88px)}footer .btn{background:var(--lilac);color:var(--ink)}footer .btn:hover{background:var(--hot)}
+footer .in{display:grid;gap:18px}
+@media(max-width:820px){.lab,.pair,.cols,.steps{grid-template-columns:minmax(0,1fr)}.read{grid-template-columns:1fr 1fr}.read>.wide{grid-column:1/-1}.note{min-height:0}}
+@media(max-width:700px){#bln{grid-template-columns:repeat(6,minmax(0,1fr))}.mm{grid-template-columns:1fr 1fr}.mm>:first-child{grid-column:1/-1}.top{grid-template-columns:minmax(0,1fr)}.layers{gap:4px}.layers button{width:42px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<nav aria-label="Navigasi utama"><a href="#proyek">Proyek</a><a href="#magang">Magang</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></nav>
+<header class="hero"><div class="in top"><div class="say"><img src="foto-adam.png" width="440" height="490" alt="Foto Adam Salasa berkacamata, menoleh ke samping"><h1>Adam Salasa</h1>
+<p>Data analyst lulusan S1 Sains Data. Saya mengolah data dengan Python, SQL, dan Excel, lalu menyajikannya agar mudah dipahami.</p>
+<div class="acts"><a class="btn" href="#proyek">Lihat proyek</a><a class="btn line cv" href="CV_Adam_Salasa.pdf" download>Unduh CV</a></div></div>
+<div class="net"><div class="view"><canvas id="c1" role="img" aria-label="Model Autoencoder tugas akhir dalam bentuk 3D, tujuh lapisan dengan 30, 16, 8, 4, 8, 16, dan 30 neuron"></canvas></div>
+<div class="layers" id="layers" role="group" aria-label="Pilih lapisan model"></div>
+<p id="info" aria-live="polite">Ini model tugas akhir saya dalam bentuk 3D. Geser untuk memutarnya, atau pilih angka untuk melihat tugas setiap lapisan.</p>
+<button class="stop" id="stop" type="button">Hentikan animasi</button></div></div></header>
+<main>
+<section id="proyek" class="night band"><div class="in">
+<div class="lead"><h2>Mencari 492 kecurangan di antara 284.807 transaksi</h2>
+<p>Tugas akhir, 2026. Hanya 0,17% transaksi kartu kredit pada data ini yang merupakan kecurangan. Saya melatih model Autoencoder dengan transaksi normal saja, lalu menandai transaksi yang polanya menyimpang. Geser batasnya untuk melihat akibat setiap pilihan.</p></div>
+<div class="lab"><figure><div class="view cube"><canvas id="c2" role="img" aria-label="492 kubus, satu untuk setiap transaksi kecurangan"></canvas></div><div id="dots" role="img" aria-label="492 titik, satu untuk setiap transaksi kecurangan"></div>
+<figcaption class="cap">Satu kubus mewakili satu transaksi kecurangan pada data uji. Yang ungu tertangkap, yang oranye jatuh karena lolos.</figcaption></figure>
+<div class="read">
+<div class="wide"><label for="batas">Batas kejanggalan: persentil <output id="p" for="batas">99,5</output></label>
+<input id="batas" type="range" min="0" max="9" step="1" value="8"><div class="ends"><span>Longgar, banyak ditandai</span><span>Ketat, sedikit ditandai</span></div></div>
+<p class="ok"><span class="num" id="tp">406</span>kecurangan tertangkap</p>
+<p class="no"><span class="num" id="fn">86</span>kecurangan lolos</p>
+<p class="wide"><span class="num" id="fp">294</span>salah alarm dari 56.863 transaksi normal</p>
+<p class="note wide" id="why"></p></div></div>
+</div></section>
+<section class="band"><div class="in pair">
+<div class="stack"><h2>Setiap putusan disertai alasannya</h2>
+<p>Model ini saya kemas menjadi aplikasi Streamlit untuk pengguna awam. Pengguna mengunggah berkas Excel atau CSV, lalu aplikasi memberi putusan dan menjelaskannya dengan kalimat sehari-hari. Pada uji coba 100 transaksi, akurasinya 93%, dengan rata-rata 91,0% dari 1.000 kali pengujian ulang.</p>
+<h3>Empat fitur menyumbang sekitar 58% galat model pada transaksi kecurangan</h3>
+<div class="bars" id="bars"></div>
+<p class="small">Nama fitur pada dataset ini disamarkan untuk melindungi data nasabah. Kemampuan model membedakan kedua kelas, AUC-ROC, adalah 0,9626. Aplikasi masih berupa simulasi lokal.</p></div>
+<div class="tilt" id="tilt"><img src="aplikasi.jpg" width="900" height="755" alt="Tampilan aplikasi: transaksi 3 diputuskan FRAUD dengan skor kejanggalan 5,47, di atas batas 1"></div>
+</div></section>
+<section id="magang" class="rain band"><div class="in">
+<div class="lead"><h2>Membaca pola hujan bersama BMKG</h2>
+<p>Mahasiswa magang di Stasiun Klimatologi Yogyakarta, Januari sampai Juni 2025. Grafik ini menunjukkan curah hujan bulanan dari data yang saya olah. Hujan sangat sedikit pada Juni sampai Oktober 2023, sedangkan Januari 2024 menjadi bulan terbasah. Pilih bulan untuk melihat angkanya.</p></div>
+<div class="view"><canvas id="c3" role="img" aria-label="Grafik batang 3D curah hujan bulanan tahun 2023 dan 2024"></canvas></div>
+<div id="bln" role="group" aria-label="Pilih bulan"></div>
+<div class="mm" aria-live="polite"><p><b id="bn"></b></p><p><span class="num" id="b3"></span>2023, batang putih di depan</p><p class="ok"><span class="num" id="b4"></span>2024, batang hitam di belakang</p></div>
+<ol class="steps"><li><h3>Mengolah data</h3><p>Memasukkan data curah hujan harian, lalu merangkumnya menjadi total bulanan.</p></li>
+<li><h3>Mengelompokkan bulan</h3><p>Menghitung indeks SPI untuk menandai bulan kering, normal, dan basah. Agustus 2024 tergolong kering, sedangkan November dan Desember 2024 tergolong basah.</p></li>
+<li><h3>Mencoba prediksi</h3><p>Membangun model LSTM untuk memprediksi curah hujan harian dan membandingkan hasilnya dengan data aktual.</p></li></ol>
+<p class="small src">Sumber: Stasiun Klimatologi DI Yogyakarta, BMKG. Hari yang tidak terukur sudah diisi saat pengolahan.</p>
+</div></section>
+<section id="profil" class="band"><div class="in cols">
+<div><h2>Keahlian</h2><div id="ball" aria-hidden="true"></div><dl>
+<div class="row"><dt>Pengolahan data</dt><dd>Python (Pandas, NumPy), SQL, Microsoft Excel</dd></div>
+<div class="row"><dt>Analisis dan pemodelan</dt><dd>Statistik, Scikit-learn, TensorFlow/Keras, LSTM, Autoencoder</dd></div>
+<div class="row"><dt>Visualisasi dan aplikasi</dt><dd>Matplotlib, Streamlit</dd></div></dl></div>
+<div><h2>Pendidikan dan organisasi</h2><dl>
+<div class="row"><dt>S1 Sains Data</dt><dd>Universitas Teknologi Yogyakarta, <span class="yr">2022–2027</span><br>IPK 3,42 dari 4,00</dd></div>
+<div class="row"><dt>Wakil Ketua Divisi PSDM</dt><dd>Himpunan Mahasiswa Sains Data, <span class="yr">2023–2024</span><br>Divisi Pengembangan Sumber Daya Mahasiswa. Menyelenggarakan seminar Data Explorer bersama tim panitia.</dd></div></dl></div>
+</div></section></main>
+<footer id="kontak" class="band"><div class="in"><h2>Mari bekerja dengan data</h2>
+<p>Saya berdomisili di Kebumen dan mencari posisi data analyst.</p>
+<div class="acts"><a class="btn" href="mailto:adamsalasa2@gmail.com">adamsalasa2@gmail.com</a><a class="btn line cv" href="CV_Adam_Salasa.pdf" download>Unduh CV</a></div>
+<p class="small">Sumber data proyek: Credit Card Fraud Detection Dataset, Machine Learning Group ULB, melalui Kaggle.</p></div></footer>
+<script src="three.min.js"></script>
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+let paused=still.matches;
+const G=self.gerak=!still.matches&&!!self.gsap&&!!self.ScrollTrigger;if(G)gsap.registerPlugin(ScrollTrigger);
+const wake=[];
+// Satu adegan 3D: hanya digambar saat terlihat di layar
+const scene=(id,cam,build)=>{
+  const cv=$(id),box=cv.parentElement,gl=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+  gl.setPixelRatio(Math.min(devicePixelRatio,1.75));
+  const sc=new THREE.Scene(),g=new THREE.Group(),c=new THREE.PerspectiveCamera(38,1,.1,200);
+  sc.add(g,new THREE.HemisphereLight(0xffffff,0x6688cc,.85));
+  const sun=new THREE.DirectionalLight(0xffffff,.7);sun.position.set(4,9,8);sc.add(sun);
+  const st={vy:0,drag:false,t:0,dirty:true},tick=build(g,st,c);
+  let on=false,raf=0,last=0;
+  const frame=now=>{raf=0;const dt=Math.max(0,Math.min((now-last)/1000,.05));last=now;
+    const busy=tick(paused?0:dt,dt);
+    if(!st.drag){g.rotation.y+=st.vy;st.vy*=.94}
+    gl.render(sc,c);
+    if(on&&(!paused||busy||st.drag||Math.abs(st.vy)>.0005))go()};
+  const go=()=>{if(!raf&&on){if(!last||performance.now()-last>200)last=performance.now();raf=requestAnimationFrame(frame)}};
+  wake.push(go);st.go=go;
+  const size=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;gl.setSize(w,h,false);c.aspect=w/h;
+    const k=Math.max(1,cam.fit/(w/h));c.position.set(0,cam.y*k,cam.z*k);c.lookAt(0,cam.at||0,0);c.updateProjectionMatrix();go()};
+  const sizeObs=new ResizeObserver(size);sizeObs.observe(box);
+  const seen=new IntersectionObserver(e=>{on=e[0].isIntersecting;go()});seen.observe(box);
+  let x=0,x0=0;
+  cv.addEventListener('pointerdown',e=>{st.drag=true;x=x0=e.clientX;cv.setPointerCapture(e.pointerId);go()});
+  cv.addEventListener('pointermove',e=>{if(!st.drag)return;st.vy=(e.clientX-x)*.008;g.rotation.y+=st.vy;x=e.clientX});
+  cv.addEventListener('pointerup',e=>{st.drag=false;if(st.tap&&Math.abs(e.clientX-x0)<6){const r=cv.getBoundingClientRect();st.tap({x:(e.clientX-r.left)/r.width*2-1,y:1-(e.clientY-r.top)/r.height*2})}});
+  cv.addEventListener('pointercancel',()=>st.drag=false);
+  return st};
+const col=h=>new THREE.Color(h);
+const LILAC=col('#c3b1ff'),CUBE=col('#a08af5'),HOT=col('#ff5a2b'),INK=col('#0b0b0b'),WHITE=col('#ffffff');
+
+const SIZE=[30,16,8,4,8,16,30],INFO=[
+ 'Masukan: 30 fitur setiap transaksi, yaitu waktu, nominal, dan V1 sampai V28.',
+ 'Encoder: 30 fitur mulai dipadatkan menjadi 16 neuron.',
+ 'Encoder: pola transaksi dipadatkan lagi menjadi 8 neuron.',
+ 'Bottleneck: inti pola transaksi disimpan hanya dalam 4 neuron.',
+ 'Decoder: pola mulai dibangun kembali dari 4 menjadi 8 neuron.',
+ 'Decoder: pola dibangun lagi menjadi 16 neuron.',
+ 'Keluaran: 30 fitur hasil rekonstruksi. Jika jauh berbeda dari masukan, transaksi dicurigai sebagai kecurangan.'];
+$('layers').innerHTML=SIZE.map((n,i)=>`<button type="button" aria-pressed="false" aria-label="Lapisan ${i+1}, ${n} neuron">${n}</button>`).join('');
+let pick=-1,net=null;
+const B=[...$('layers').children];
+B.forEach((b,i)=>b.onclick=()=>{pick=pick===i?-1:i;B.forEach((o,j)=>o.setAttribute('aria-pressed',j===pick));
+  $('info').textContent=pick<0?'Geser model untuk memutarnya, atau pilih angka untuk melihat tugas setiap lapisan.':INFO[i];net?.go()});
+$('stop').onclick=()=>{paused=!paused;name();wake.forEach(f=>f())};
+const name=()=>$('stop').textContent=paused?'Jalankan animasi':'Hentikan animasi';name();
+
+const BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'],
+ RR=[[299.7,364.9,349.7,224.6,137.6,2.1,32.1,4.2,.9,0,220.7,230.8],[700,360.2,390.1,324.4,31.4,64.9,19.3,10,79.7,42,540.4,457.5]];
+let bln=0,segar=null;
+$('bln').innerHTML=BL.map(b=>`<button type="button" aria-label="${b}">${b.slice(0,3)}</button>`).join('');
+const bulan=i=>{bln=i;[...$('bln').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('bn').textContent=BL[i];
+  const f=v=>v.toLocaleString('id-ID',{minimumFractionDigits:1})+' mm';$('b3').textContent=f(RR[0][i]);$('b4').textContent=f(RR[1][i]);segar?.()};
+[...$('bln').children].forEach((b,i)=>b.onclick=()=>bulan(i));bulan(0);
+try{
+const M=new THREE.Matrix4(),Q=new THREE.Quaternion(),V=new THREE.Vector3(),S=new THREE.Vector3(),C=new THREE.Color();
+
+net=scene('c1',{y:2.2,z:15.5,fit:1.25},(g,st)=>{
+  const ring=(n,r,x,o=0)=>Array.from({length:n},(_,i)=>{const a=i/n*Math.PI*2+o;return new THREE.Vector3(x,Math.cos(a)*r,Math.sin(a)*r)});
+  const L=SIZE.map((n,i)=>{const x=(i-3)*1.65;return n===30?[...ring(19,3.3,x),...ring(11,1.9,x,.2)]:ring(n,{16:2.5,8:1.6,4:.8}[n],x,i*.2)});
+  const all=L.flatMap((a,i)=>a.map(p=>({p,i})));
+  const tone=i=>i===3?HOT:i===0||i===6?INK:WHITE;
+  const mesh=new THREE.InstancedMesh(new THREE.SphereGeometry(.17,18,14),new THREE.MeshStandardMaterial({roughness:.35}),all.length);
+  const now=all.map(()=>1),form={v:G?0:1};
+  const raw=all.map(()=>new THREE.Vector3((Math.random()-.5)*13,(Math.random()-.5)*8,(Math.random()-.5)*8));
+  const wait=all.map(a=>a.i*.07+Math.random()*.12),out=t=>t<=0?0:t>=1?1:1-Math.pow(2,-10*t);
+  const pos=[];for(let i=0;i<6;i++)for(const a of L[i])for(const b of L[i+1])pos.push(a.x,a.y,a.z,b.x,b.y,b.z);
+  const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+  const wire=new THREE.LineBasicMaterial({color:0x0b0b0b,transparent:true,opacity:.2});g.add(mesh,new THREE.LineSegments(lg,wire));
+  if(G)gsap.to(form,{v:1,duration:2.2,delay:.25,ease:'none',onUpdate:()=>st.go()});
+  const NP=46,pulse=new THREE.InstancedMesh(new THREE.SphereGeometry(.085,10,8),new THREE.MeshBasicMaterial(),NP);
+  const path=()=>L.map(a=>a[Math.random()*a.length|0]);
+  const ps=Array.from({length:NP},(_,i)=>({r:path(),t:Math.random()*6,v:.9+Math.random()*.7}));
+  ps.forEach((p,i)=>pulse.setColorAt(i,INK));g.add(pulse);
+  g.rotation.y=-.55;
+  return(dt,rt)=>{let busy=form.v<1;if(!st.drag)g.rotation.y+=dt*.16;
+    wire.opacity=.2*Math.max(0,form.v*2.5-1.5);pulse.visible=form.v>.85;
+    all.forEach(({p,i},k)=>{const want=pick<0?1:pick===i?1.75:.7;if(Math.abs(want-now[k])>.01){now[k]+=(want-now[k])*Math.min(1,rt*9+.02);busy=true}
+      mesh.setMatrixAt(k,M.compose(V.lerpVectors(raw[k],p,out((form.v-wait[k])/.42)),Q.identity(),S.setScalar(now[k])));mesh.setColorAt(k,C.copy(tone(i)).multiplyScalar(pick<0||pick===i?1:.62))});
+    mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;
+    ps.forEach((p,i)=>{p.t+=dt*p.v;if(p.t>=6){p.t=0;p.r=path()}const k=Math.floor(p.t),f=p.t-k;
+      pulse.setMatrixAt(i,M.compose(V.lerpVectors(p.r[k],p.r[k+1],f),Q.identity(),S.setScalar(1)))});
+    pulse.instanceMatrix.needsUpdate=true;return busy}});
+
+// 492 kubus: yang lolos jatuh ke bawah bidang batas
+const N=492,W=30,H=17;let miss=G?0:86,mulai=!G;
+const cube=scene('c2',{y:11,z:19,fit:1.3,at:-1.9},(g,st)=>{
+  const mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(.38,.38,.38),new THREE.MeshStandardMaterial({roughness:.45}),N);
+  const order=Array.from({length:N},(_,i)=>i);let seed=7;
+  for(let i=N-1;i>0;i--){seed=(seed*16807)%2147483647;const j=seed%(i+1);[order[i],order[j]]=[order[j],order[i]]}
+  const rank=[];order.forEach((c,i)=>rank[c]=i);
+  const at=Array.from({length:N},(_,i)=>rank[i]>=N-miss?1:0);
+  const plane=new THREE.Mesh(new THREE.BoxGeometry(16.4,.05,9.8),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.16,depthWrite:false}));
+  plane.position.y=-.55;g.add(mesh,plane);g.rotation.y=-.4;let t=0;
+  return(dt,rt)=>{t+=dt;let busy=false;if(!st.drag)g.rotation.y=g.rotation.y+Math.cos(t*.35)*dt*.06;
+    for(let i=0;i<N;i++){const want=rank[i]>=N-miss?1:0,d=want-at[i];if(Math.abs(d)>.002){at[i]+=d*Math.min(1,rt*5);busy=true}
+      const x=(i%W-(W-1)/2)*.53,z=((i/W|0)-(H-1)/2)*.56,a=at[i];
+      V.set(x,.35*(1-a)+Math.sin(t*1.6+x*.7+z*.5)*.16*(1-a)-a*(2.5+(i*37%23)/23*1.7),z);
+      Q.setFromAxisAngle(S.set(.6,.3,.74).normalize(),a*(i%7+1));
+      mesh.setMatrixAt(i,M.compose(V,Q,S.setScalar(1)));mesh.setColorAt(i,C.copy(CUBE).lerp(HOT,a))}
+    mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;return busy}});
+let akhir=86;
+if(G)ScrollTrigger.create({trigger:'#c2',start:'top 75%',once:true,onEnter:()=>{mulai=true;miss=akhir;cube.go()}});
+self.jatuh=n=>{akhir=n;if(mulai)miss=n;$('c2').setAttribute('aria-label',`492 kubus kecurangan: ${N-n} tertangkap, ${n} lolos`);cube.go()};
+
+// Curah hujan bulanan (mm) dari data harian Stasiun Klimatologi Yogyakarta
+const hujan=scene('c3',{y:6,z:13.2,fit:1.85,at:1.75},(g,st,cam)=>{
+  const bars=[],key=[WHITE,INK];
+  RR.forEach((y,j)=>y.forEach((v,i)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(.72,1,.72),new THREE.MeshStandardMaterial({roughness:.4,color:key[j]}));
+    const h=Math.max(.03,v/700*5.2);m.scale.y=h;m.position.set((i-5.5)*1.12,h/2,j?-.75:.75);m.userData={i,j,h};bars.push(m);g.add(m)}));
+  const floor=new THREE.Mesh(new THREE.BoxGeometry(14.2,.06,3.4),new THREE.MeshBasicMaterial({color:0xdf4517}));floor.position.y=-.04;g.add(floor);
+  BL.forEach((t,i)=>{const k=document.createElement('canvas');k.width=128;k.height=64;const x=k.getContext('2d');x.font='700 46px "Familjen Grotesk",Arial,sans-serif';x.textAlign='center';x.fillStyle='#0b0b0b';const tx=new THREE.CanvasTexture(k),tulis=()=>{x.clearRect(0,0,128,64);x.fillText(t.slice(0,3),64,46);tx.needsUpdate=true};tulis();document.fonts?.load('700 46px "Familjen Grotesk"').then(()=>{tulis();st.go?.()},()=>{});
+    const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:false}));sp.scale.set(1.25,.62,1);sp.position.set((i-5.5)*1.12,-.45,1.9);g.add(sp)});
+  const R=90,rp=new Float32Array(R*6),rg=new THREE.BufferGeometry();
+  const d=Array.from({length:R},()=>({x:(Math.random()-.5)*26,y:Math.random()*9,z:-3-Math.random()*6,v:6+Math.random()*4}));
+  rg.setAttribute('position',new THREE.BufferAttribute(rp,3));
+  const rain=new THREE.LineSegments(rg,new THREE.LineBasicMaterial({color:0x0b0b0b,transparent:true,opacity:.35}));rain.frustumCulled=false;g.add(rain);
+  const ray=new THREE.Raycaster();st.tap=p=>{ray.setFromCamera(p,cam);const h=ray.intersectObjects(bars)[0];if(h)bulan(h.object.userData.i)};
+  const grow=BL.map(()=>({v:G?0:1}));
+  if(G)gsap.to(grow,{v:1,duration:.9,ease:'expo.out',stagger:.06,onUpdate:()=>st.go(),scrollTrigger:{trigger:'#c3',start:'top 65%',once:true}});
+  let t=0;g.rotation.y=-.28;
+  return dt=>{t+=dt;if(!st.drag)g.rotation.y+=Math.cos(t*.4)*dt*.05;
+    for(const m of bars){const h=Math.max(.03,m.userData.h*grow[m.userData.i].v);m.scale.y=h;m.position.y=h/2;const on=m.userData.i===bln;m.material.color.copy(on?LILAC:key[m.userData.j]);if(on&&m.userData.j)m.material.color.set('#9c82f5')}
+    d.forEach((r,i)=>{r.y-=r.v*dt;if(r.y<0){r.y=9;r.x=(Math.random()-.5)*26}rp.set([r.x,r.y,r.z,r.x,r.y+.5,r.z],i*6)});
+    rg.attributes.position.needsUpdate=true}});
+segar=hujan.go;
+}catch(e){document.body.classList.add('flat');self.jatuh=null}
+
+// Bola keahlian
+const ball=$('ball'),W3=['Python','SQL','Excel','Pandas','NumPy','Statistik','Scikit-learn','TensorFlow','Keras','LSTM','Autoencoder','Matplotlib','Streamlit'],TINTA=['#0b0b0b','#5a3fd6','#c93a0e'];
+ball.innerHTML=W3.map((w,i)=>`<span style="color:${TINTA[i%3]}">${w}</span>`).join('');
+const tags=[...ball.children].map((e,i)=>{const y=1-2*(i+.5)/W3.length,r=Math.sqrt(1-y*y),a=i*2.4;return{e,x:Math.cos(a)*r,y,z:Math.sin(a)*r}});
+let ang=0,vel=0,hold=false,px=0,vis=false,bf=0,bl=0;
+const spin=n=>{bf=0;const dt=Math.max(0,Math.min((n-bl)/1000,.05));bl=n;if(!hold){ang+=vel+(paused?0:dt*.35);vel*=.94}
+  const rx=Math.min(ball.clientWidth/2-62,215),ry=ball.clientHeight/2-24,c=Math.cos(ang),s=Math.sin(ang);
+  for(const o of tags){const x=o.x*c+o.z*s,z=o.z*c-o.x*s;o.e.style.transform=`translate(-50%,-50%) translate3d(${x*rx}px,${o.y*ry}px,0) scale(${.95+z*.35})`;o.e.style.opacity=.78+z*.22;o.e.style.zIndex=Math.round(z*10)+10}
+  if(vis&&(!paused||hold||Math.abs(vel)>.0005))roll()};
+const roll=()=>{if(!bf)bf=requestAnimationFrame(spin)};wake.push(roll);
+const ballSeen=new IntersectionObserver(e=>{vis=e[0].isIntersecting;roll()});ballSeen.observe(ball);
+const ballSize=new ResizeObserver(roll);ballSize.observe(ball);
+ball.addEventListener('pointerdown',e=>{hold=true;px=e.clientX;ball.setPointerCapture(e.pointerId);roll()});
+ball.addEventListener('pointermove',e=>{if(hold){vel=(e.clientX-px)*.007;ang+=vel;px=e.clientX}});
+for(const n of ['pointerup','pointercancel'])ball.addEventListener(n,()=>hold=false);
+
+const tilt=$('tilt'),pic=tilt.firstElementChild;
+if(G){gsap.set(pic,{rotationX:4,rotationY:-12});
+  const rx=gsap.quickTo(pic,'rotationX',{duration:.5,ease:'power3'}),ry=gsap.quickTo(pic,'rotationY',{duration:.5,ease:'power3'});
+  tilt.addEventListener('pointermove',e=>{const r=tilt.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*22);rx((.5-(e.clientY-r.top)/r.height)*16)});
+  tilt.addEventListener('pointerleave',()=>{rx(4);ry(-12)})}
+
+const menu=[...document.querySelectorAll('nav a')],where=()=>{let cur='';for(const a of menu){const r=document.querySelector(a.hash).getBoundingClientRect();if(r.top<innerHeight*.45)cur=a.hash}
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)cur='#kontak';menu.forEach(a=>a.hash===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',where,{passive:true});where();
+}
+</script>
+<script>
+{
+// persentil, salah alarm, kecurangan lolos (Tabel 4.1 naskah publikasi)
+const T=[['90',5664,45],['92',4600,52],['94',3430,56],['95',2861,57],['96',2289,62],['97',1754,62],['98',1186,66],['99',577,71],['99,5',294,86],['99,9',60,202]];
+const $=i=>document.getElementById(i),N=492,f=n=>n.toLocaleString('id-ID');
+$('dots').innerHTML='<i></i>'.repeat(N);
+const D=[...$('dots').children],r=$('batas');
+const nil={a:406,c:294},tulis=()=>{$('tp').textContent=Math.round(nil.a);$('fn').textContent=N-Math.round(nil.a);$('fp').textContent=f(Math.round(nil.c))};
+const angka=(a,b,c)=>{if(self.gerak)gsap.to(nil,{a,c,duration:.45,ease:'power3.out',overwrite:true,onUpdate:tulis});else{nil.a=a;nil.c=c;tulis()}};
+const draw=()=>{const [p,fp,fn]=T[r.value];
+$('p').textContent=p;angka(N-fn,fn,fp);
+self.jatuh?.(fn);
+D.forEach((d,i)=>d.className=i>=N-fn?'x':'');
+r.setAttribute('aria-valuetext','persentil '+p);
+$('dots').setAttribute('aria-label',`${N-fn} dari 492 kecurangan tertangkap, ${fn} lolos`);
+$('why').textContent=r.value==8?'Batas ini yang saya pilih. Salah alarm masih dapat diperiksa ulang, sedangkan kecurangan yang lolos langsung menjadi kerugian.':r.value==9?'Salah alarm paling sedikit, tetapi kecurangan yang lolos naik menjadi 202. Karena itu saya memilih persentil 99,5.':`Dibandingkan pilihan saya, 99,5, batas ini menangkap ${86-fn} kecurangan lebih banyak, tetapi menambah ${f(fp-294)} salah alarm.`};
+r.addEventListener('input',draw);draw();
+$('bars').innerHTML=[['V14',21.3],['V17',16.9],['V12',12.2],['V10',7.3]].map(([a,b])=>`<div><span>${a}</span><i style="width:${b/21.3*100}%"></i><b>${f(b)}%</b></div>`).join('');
+if(self.gerak)gsap.from('#bars i',{scaleX:0,duration:.8,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:'#bars',start:'top 85%',once:true}});
+}
+</script><script>
+{
+// Di web biasa tautan CV langsung mengunduh. Di pratinjau Claude, unduhan harus lewat fitur khususnya.
+if(window.claude?.use){
+  const siap=claude.use('downloads').catch(()=>null),berkas=fetch('CV_Adam_Salasa.pdf').then(r=>r.ok?r.blob():null).catch(()=>null);
+  for(const a of document.querySelectorAll('.cv'))a.addEventListener('click',async e=>{e.preventDefault();
+    const info=t=>{let s=a.parentElement.querySelector('small');if(!s){s=document.createElement('small');s.setAttribute('role','status');a.parentElement.append(s)}s.textContent=t};
+    info('Menyiapkan CV...');const [d,data]=await Promise.all([siap,berkas]);
+    if(!d||!data)return info('CV belum bisa diunduh dari pratinjau ini.');
+    try{await d.save({filename:'CV_Adam_Salasa.pdf',data});info('CV sudah disimpan.')}catch{info('Unduhan dibatalkan. Tekan lagi untuk mengulang.')}})}
+}
+</script></body></html>
