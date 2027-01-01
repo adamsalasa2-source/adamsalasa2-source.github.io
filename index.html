@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <title>Portofolio Adam Salasa</title>
+<link rel="icon" href="ikon.svg" type="image/svg+xml"><link rel="icon" href="ikon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="ikon-180.png">
 <link rel="artifact-thumbnail" href="pratinjau.jpg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Adam Salasa, Data Analyst">
@@ -35,7 +36,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 html{scrollbar-color:var(--ink) #fff;accent-color:var(--ink)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .night :focus-visible,footer :focus-visible{outline-color:#fff}
-.in{width:min(1180px,100% - 40px);margin-inline:auto}
+.in{width:min(1180px,100% - 40px);margin-inline:auto;position:relative;z-index:2}
+#alir{position:fixed;inset:0;height:100vh;height:100lvh;z-index:1;pointer-events:none;display:none}
 .band{padding-block:clamp(56px,7vw,100px)}
 nav{position:sticky;top:12px;z-index:5;width:max-content;max-width:calc(100% - 24px);margin:12px auto -62px;display:flex;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:2px}
 nav a{padding:9px clamp(11px,2vw,20px);border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;line-height:26px;color:inherit;transition:background .2s}
@@ -96,6 +98,12 @@ section{overflow-x:clip}.mm .num{font-size:clamp(25px,4.4vw,54px);white-space:no
 #ball span{position:absolute;left:50%;top:50%;font-weight:700;font-size:22px;white-space:nowrap;will-change:transform}
 .row{border-top:2px solid var(--ink);padding-block:18px;display:grid;gap:4px}
 .row dt{font-weight:700;font-size:19px}
+.jalan{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:58px 20px 20px minmax(0,1fr);column-gap:12px;grid-template-rows:repeat(5,minmax(112px,auto)) auto}
+.jalan li{display:contents}.jalan time,.jalan .th{grid-column:1/-1;grid-row:var(--a);border-top:2px solid var(--ink);padding-top:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.jalan .th{grid-column:1}
+.jalan i{grid-column:2;grid-row:var(--a)/span var(--n,1);margin-top:2px;background:var(--lilac);border-radius:0 0 10px 10px;transform-origin:50% 0}.jalan i.k{grid-column:3;background:var(--hot)}.jalan i.g{background:var(--ink)}
+.jalan div{grid-column:4;grid-row:var(--a)/span var(--n,1);padding:12px 0 18px;display:grid;gap:4px;align-content:start;background:#fff;margin-top:2px}.jalan div p{text-wrap:pretty}
+.jalan h3{font-size:19px}.jalan h3 a{text-underline-offset:4px;color:inherit}.jalan h3 a:hover{background:var(--lilac)}
 dl{margin-top:26px}.yr{white-space:nowrap}
 footer{background:var(--ink);color:#fff}footer h2{font-size:clamp(38px,7vw,88px)}footer .btn{background:var(--lilac);color:var(--ink)}footer .btn:hover{background:var(--hot)}
 footer .in{display:grid;gap:18px}
@@ -104,6 +112,7 @@ footer .in{display:grid;gap:18px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head><body>
 <nav aria-label="Navigasi utama"><a href="#proyek">Proyek</a><a href="#magang">Magang</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></nav>
+<canvas id="alir" aria-hidden="true"></canvas>
 <header class="hero"><div class="in top"><div class="say"><img src="foto-adam.png" width="440" height="490" alt="Foto Adam Salasa berkacamata, menoleh ke samping"><h1>Adam Salasa</h1>
 <p>Data analyst lulusan S1 Sains Data. Saya mengolah data dengan Python, SQL, dan Excel, lalu menyajikannya agar mudah dipahami.</p>
 <div class="acts"><a class="btn" href="#proyek">Lihat proyek</a><a class="btn line cv" href="CV_Adam_Salasa.pdf" download>Unduh CV</a></div></div>
@@ -149,9 +158,12 @@ footer .in{display:grid;gap:18px}
 <div class="row"><dt>Pengolahan data</dt><dd>Python (Pandas, NumPy), SQL, Microsoft Excel</dd></div>
 <div class="row"><dt>Analisis dan pemodelan</dt><dd>Statistik, Scikit-learn, TensorFlow/Keras, LSTM, Autoencoder</dd></div>
 <div class="row"><dt>Visualisasi dan aplikasi</dt><dd>Matplotlib, Streamlit</dd></div></dl></div>
-<div><h2>Pendidikan dan organisasi</h2><dl>
-<div class="row"><dt>S1 Sains Data</dt><dd>Universitas Teknologi Yogyakarta, <span class="yr">2022–2027</span></dd></div>
-<div class="row"><dt>Wakil Ketua Divisi PSDM</dt><dd>Himpunan Mahasiswa Sains Data, <span class="yr">2023–2024</span><br>Divisi Pengembangan Sumber Daya Mahasiswa. Menyelenggarakan seminar Data Explorer bersama tim panitia.</dd></div></dl></div>
+<div><h2>Perjalanan saya</h2><ol class="jalan" id="jalan">
+<li style="--a:1"><time datetime="2022">2022</time><i style="--n:5"></i><div><h3>Masuk S1 Sains Data</h3><p>Universitas Teknologi Yogyakarta.</p></div></li>
+<li style="--a:2"><time datetime="2023">2023</time><span class="th" style="--a:3" aria-hidden="true">2024</span><i class="k" style="--n:2"></i><div style="--n:2"><h3>Wakil Ketua Divisi PSDM</h3><p>Himpunan Mahasiswa Sains Data, <span class="yr">2023–2024</span>. Divisi Pengembangan Sumber Daya Mahasiswa. Menyelenggarakan seminar Data Explorer bersama tim panitia.</p></div></li>
+<li style="--a:4"><time datetime="2025">2025</time><i class="k" style="height:50%"></i><div><h3><a href="#magang">Magang di Stasiun Klimatologi</a></h3><p>BMKG Yogyakarta, Januari sampai Juni. Mengolah data curah hujan.</p></div></li>
+<li style="--a:5"><time datetime="2026">2026</time><i class="k"></i><div><h3><a href="#proyek">Tugas akhir</a></h3><p>Deteksi kecurangan transaksi dengan Autoencoder.</p></div></li>
+<li style="--a:6"><time datetime="2027">2027</time><i class="g" style="height:22px;width:20px;border-radius:50%;margin-top:14px"></i><div><h3>Lulus S1 Sains Data</h3><p>Mencari posisi data analyst.</p></div></li></ol></div>
 </div></section></main>
 <footer id="kontak" class="band"><div class="in"><h2>Mari bekerja dengan data</h2>
 <p>Saya berdomisili di Kebumen dan mencari posisi data analyst.</p>
@@ -192,7 +204,7 @@ const scene=(id,cam,build)=>{
   cv.addEventListener('pointermove',e=>{if(!st.drag)return;st.vy=(e.clientX-x)*.008;g.rotation.y+=st.vy;x=e.clientX});
   cv.addEventListener('pointerup',e=>{st.drag=false;if(st.tap&&Math.abs(e.clientX-x0)<6){const r=cv.getBoundingClientRect();st.tap({x:(e.clientX-r.left)/r.width*2-1,y:1-(e.clientY-r.top)/r.height*2})}});
   cv.addEventListener('pointercancel',()=>st.drag=false);
-  return st};
+  st.g=g;st.c=c;st.cv=cv;tick(0,0);return st};
 const col=h=>new THREE.Color(h);
 const LILAC=col('#c3b1ff'),CUBE=col('#a08af5'),HOT=col('#ff5a2b'),INK=col('#0b0b0b'),WHITE=col('#ffffff');
 
@@ -206,6 +218,8 @@ const SIZE=[30,16,8,4,8,16,30],INFO=[
  'Keluaran: 30 fitur hasil rekonstruksi. Jika jauh berbeda dari masukan, transaksi dicurigai sebagai kecurangan.'];
 $('layers').innerHTML=SIZE.map((n,i)=>`<button type="button" aria-pressed="false" aria-label="Lapisan ${i+1}, ${n} neuron">${n}</button>`).join('');
 let pick=-1,net=null;
+// Dipakai bersama transisi: sisa neuron, kubus yang sudah tiba, dan tinggi batang
+const SISA=new Float32Array(112).fill(1),ADA=new Float32Array(492).fill(1),NAIK=new Float32Array(24).fill(1),LEPAS={v:0};
 const B=[...$('layers').children];
 B.forEach((b,i)=>b.onclick=()=>{pick=pick===i?-1:i;B.forEach((o,j)=>o.setAttribute('aria-pressed',j===pick));
   $('info').textContent=pick<0?'Geser model untuk memutarnya, atau pilih angka untuk melihat tugas setiap lapisan.':INFO[i];net?.go()});
@@ -239,11 +253,11 @@ net=scene('c1',{y:2.2,z:15.5,fit:1.25},(g,st)=>{
   const path=()=>L.map(a=>a[Math.random()*a.length|0]);
   const ps=Array.from({length:NP},(_,i)=>({r:path(),t:Math.random()*6,v:.9+Math.random()*.7}));
   ps.forEach((p,i)=>pulse.setColorAt(i,INK));g.add(pulse);
-  g.rotation.y=-.55;
+  g.rotation.y=-.55;st.titik=all.map(a=>a.p);st.urut=all.map(a=>a.i/6);st.warna=k=>tone(all[k].i);
   return(dt,rt)=>{let busy=form.v<1;if(!st.drag)g.rotation.y+=dt*.16;
-    wire.opacity=.2*Math.max(0,form.v*2.5-1.5);pulse.visible=form.v>.85;
+    wire.opacity=.2*Math.max(0,form.v*2.5-1.5)*Math.max(0,1-LEPAS.v*3.5);pulse.visible=form.v>.85&&LEPAS.v<.02;
     all.forEach(({p,i},k)=>{const want=pick<0?1:pick===i?1.75:.7;if(Math.abs(want-now[k])>.01){now[k]+=(want-now[k])*Math.min(1,rt*9+.02);busy=true}
-      mesh.setMatrixAt(k,M.compose(V.lerpVectors(raw[k],p,out((form.v-wait[k])/.42)),Q.identity(),S.setScalar(now[k])));mesh.setColorAt(k,C.copy(tone(i)).multiplyScalar(pick<0||pick===i?1:.62))});
+      mesh.setMatrixAt(k,M.compose(V.lerpVectors(raw[k],p,out((form.v-wait[k])/.42)),Q.identity(),S.setScalar(now[k]*Math.cbrt(SISA[k]))));mesh.setColorAt(k,C.copy(tone(i)).multiplyScalar(pick<0||pick===i?1:.62))});
     mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;
     ps.forEach((p,i)=>{p.t+=dt*p.v;if(p.t>=6){p.t=0;p.r=path()}const k=Math.floor(p.t),f=p.t-k;
       pulse.setMatrixAt(i,M.compose(V.lerpVectors(p.r[k],p.r[k+1],f),Q.identity(),S.setScalar(1)))});
@@ -258,16 +272,16 @@ const cube=scene('c2',{y:11,z:19,fit:1.3,at:-1.9},(g,st)=>{
   const rank=[];order.forEach((c,i)=>rank[c]=i);
   const at=Array.from({length:N},(_,i)=>rank[i]>=N-miss?1:0);
   const plane=new THREE.Mesh(new THREE.BoxGeometry(16.4,.05,9.8),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.16,depthWrite:false}));
-  plane.position.y=-.55;g.add(mesh,plane);g.rotation.y=-.4;let t=0;
+  st.letak=new Float32Array(N*3);st.turun=at;plane.position.y=-.55;g.add(mesh,plane);g.rotation.y=-.4;let t=0;
   return(dt,rt)=>{t+=dt;let busy=false;if(!st.drag)g.rotation.y=g.rotation.y+Math.cos(t*.35)*dt*.06;
     for(let i=0;i<N;i++){const want=rank[i]>=N-miss?1:0,d=want-at[i];if(Math.abs(d)>.002){at[i]+=d*Math.min(1,rt*5);busy=true}
       const x=(i%W-(W-1)/2)*.53,z=((i/W|0)-(H-1)/2)*.56,a=at[i];
       V.set(x,.35*(1-a)+Math.sin(t*1.6+x*.7+z*.5)*.16*(1-a)-a*(2.5+(i*37%23)/23*1.7),z);
+      st.letak[i*3]=V.x;st.letak[i*3+1]=V.y;st.letak[i*3+2]=V.z;
       Q.setFromAxisAngle(S.set(.6,.3,.74).normalize(),a*(i%7+1));
-      mesh.setMatrixAt(i,M.compose(V,Q,S.setScalar(1)));mesh.setColorAt(i,C.copy(CUBE).lerp(HOT,a))}
+      mesh.setMatrixAt(i,M.compose(V,Q,S.setScalar(ADA[i])));mesh.setColorAt(i,C.copy(CUBE).lerp(HOT,a))}
     mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;return busy}});
 let akhir=86;
-if(G)ScrollTrigger.create({trigger:'#c2',start:'top 75%',once:true,onEnter:()=>{mulai=true;miss=akhir;cube.go()}});
 self.jatuh=n=>{akhir=n;if(mulai)miss=n;$('c2').setAttribute('aria-label',`492 kubus kecurangan: ${N-n} tertangkap, ${n} lolos`);cube.go()};
 
 // Curah hujan bulanan (mm) dari data harian Stasiun Klimatologi Yogyakarta
@@ -283,14 +297,86 @@ const hujan=scene('c3',{y:6,z:13.2,fit:1.85,at:1.75},(g,st,cam)=>{
   rg.setAttribute('position',new THREE.BufferAttribute(rp,3));
   const rain=new THREE.LineSegments(rg,new THREE.LineBasicMaterial({color:0x0b0b0b,transparent:true,opacity:.35}));rain.frustumCulled=false;g.add(rain);
   const ray=new THREE.Raycaster();st.tap=p=>{ray.setFromCamera(p,cam);const h=ray.intersectObjects(bars)[0];if(h)bulan(h.object.userData.i)};
-  const grow=BL.map(()=>({v:G?0:1}));
-  if(G)gsap.to(grow,{v:1,duration:.9,ease:'expo.out',stagger:.06,onUpdate:()=>st.go(),scrollTrigger:{trigger:'#c3',start:'top 65%',once:true}});
   let t=0;g.rotation.y=-.28;
   return dt=>{t+=dt;if(!st.drag)g.rotation.y+=Math.cos(t*.4)*dt*.05;
-    for(const m of bars){const h=Math.max(.03,m.userData.h*grow[m.userData.i].v);m.scale.y=h;m.position.y=h/2;const on=m.userData.i===bln;m.material.color.copy(on?LILAC:key[m.userData.j]);if(on&&m.userData.j)m.material.color.set('#9c82f5')}
+    for(const m of bars){const h=Math.max(.03,m.userData.h*NAIK[m.userData.j*12+m.userData.i]);m.scale.y=h;m.position.y=h/2;const on=m.userData.i===bln;m.material.color.copy(on?LILAC:key[m.userData.j]);if(on&&m.userData.j)m.material.color.set('#9c82f5')}
     d.forEach((r,i)=>{r.y-=r.v*dt;if(r.y<0){r.y=9;r.x=(Math.random()-.5)*26}rp.set([r.x,r.y,r.z,r.x,r.y+.5,r.z],i*6)});
     rg.attributes.position.needsUpdate=true}});
 segar=hujan.go;
+// Transisi antarbagian: 492 kepingan data mengalir dari neuron, menjadi kubus, lalu menyusun batang hujan
+if(G)try{
+  const cv=$('alir'),gl=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+  gl.setPixelRatio(Math.min(devicePixelRatio,1.25));
+  const sc=new THREE.Scene(),o=new THREE.OrthographicCamera(0,1,0,-1,-3000,3000),hemi=new THREE.HemisphereLight(0xffffff,0x6688cc,.85),sun=new THREE.DirectionalLight(0xffffff,.7);
+  sc.add(hemi,sun);
+  // Satu bentuk yang bisa berubah dari bola (1) menjadi kubus (0)
+  const geo=new THREE.BoxGeometry(1,1,1,4,4,4),bulat=new THREE.InstancedBufferAttribute(new Float32Array(N),1);geo.setAttribute('bulat',bulat);
+  const mat=new THREE.MeshStandardMaterial({roughness:.45});
+  mat.onBeforeCompile=s=>{s.vertexShader='attribute float bulat;\n'+s.vertexShader
+    .replace('#include <beginnormal_vertex>','vec3 objectNormal=normalize(mix(normal,normalize(position),bulat));')
+    .replace('#include <begin_vertex>','vec3 transformed=mix(position,normalize(position)*.5,bulat);')};
+  const mesh=new THREE.InstancedMesh(geo,mat,N);mesh.frustumCulled=false;sc.add(mesh);
+  const R=Array.from({length:N},()=>[Math.random(),Math.random(),Math.random()]);
+  // Bagi 492 kubus ke 24 batang sesuai jumlah hujannya, sekitar 10 mm per kubus
+  const mm=RR.flat(),total=mm.reduce((a,b)=>a+b),isi=mm.map(v=>Math.floor(v/total*N));
+  mm.map((v,i)=>[v/total*N-isi[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,N-isi.reduce((a,b)=>a+b)).forEach(a=>isi[a[1]]++);
+  const slot=[];isi.forEach((n,b)=>{for(let k=0;k<n;k++)slot.push({b,k,n})});
+  for(let i=N-1,s=11;i>0;i--){s=(s*16807)%2147483647;const j=s%(i+1);[slot[i],slot[j]]=[slot[j],slot[i]]}
+  const sm=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
+  const P=new THREE.Vector3(),I=new THREE.Quaternion(),U=new THREE.Vector3(.5,.7,.5).normalize(),qa=new THREE.Quaternion(),qb=new THREE.Quaternion(),qt=new THREE.Quaternion(),qi=new THREE.Quaternion(),c1=new THREE.Color(),c2=new THREE.Color(),a={},b={};
+  const kotak=s=>{const r=s.cv.getBoundingClientRect();s.r=r;s.g.updateMatrixWorld();s.c.updateMatrixWorld();s.q.copy(s.c.quaternion).invert().multiply(s.g.quaternion);return r.top+r.height/2+scrollY};
+  // Letak benda 3D di layar, dalam piksel
+  const layar=(s,x,y,z,t)=>{P.set(x,y,z).applyMatrix4(s.g.matrixWorld).applyMatrix4(s.c.matrixWorldInverse);const d=-P.z;P.applyMatrix4(s.c.projectionMatrix);
+    t.x=s.r.left+(P.x+1)/2*s.r.width;t.y=s.r.top+(1-P.y)/2*s.r.height;t.z=-d*20;t.k=s.r.height/2/Math.tan(s.c.fov*Math.PI/360)/d};
+  for(const s of [net,cube,hujan])s.q=new THREE.Quaternion();
+  let A=-1,Z=-1,raf=0,last=0,w=0,h=0,aktif=false;
+  const selesai=()=>{SISA.fill(1);ADA.fill(1);NAIK.fill(1);LEPAS.v=0;mulai=true;miss=akhir;cv.style.display='none';aktif=false;net.go();cube.go();hujan.go()};
+  const frame=now=>{raf=0;if(paused){A=Z=-1;return selesai()}
+    const dt=Math.max(0,Math.min((now-last)/1000,.05));last=now;
+    const vh=innerHeight,y1=kotak(net),y2=kotak(cube),y3=kotak(hujan),tepi=e=>$(e).getBoundingClientRect().top,tA=tepi('proyek'),tB=tepi('magang'),judul=i=>document.querySelector(i+' .lead').getBoundingClientRect().bottom+12,jA=judul('#proyek'),jB=judul('#magang');
+    const a0=Math.max(20,y1-vh*.3),a1=Math.max(a0+200,Math.min(y2-vh*.62,tA+scrollY-90)),b0=y2+(innerWidth>820?-vh*.05:cube.r.height/2-20),b1=Math.max(b0+200,Math.min(y3-vh*.62,tB+scrollY-90));
+    const wa=Math.max(0,Math.min(1,(scrollY-a0)/(a1-a0))),wb=Math.max(0,Math.min(1,(scrollY-b0)/(b1-b0)));
+    if(A<0){A=wa;Z=wb}
+    const k=1-Math.exp(-dt*9);A+=(wa-A)*k;Z+=(wb-Z)*k;if(Math.abs(wa-A)<.0015)A=wa;if(Math.abs(wb-Z)<.0015)Z=wb;
+    LEPAS.v=A;if(A>.985&&!mulai){mulai=true;miss=akhir}
+    const terbang=(A>0&&A<1)||(Z>0&&Z<1);SISA.fill(0);NAIK.fill(0);
+    if(terbang){
+      if(!aktif){aktif=true;cv.style.display='block'}
+      if(w!==cv.clientWidth||h!==cv.clientHeight){w=cv.clientWidth;h=cv.clientHeight;gl.setSize(w,h,false);o.right=w;o.bottom=-h;o.updateProjectionMatrix()}
+      qi.copy(cube.c.quaternion).invert();hemi.position.set(0,1,0).applyQuaternion(qi);sun.position.set(4,9,8).applyQuaternion(qi)}
+    const lebar=innerWidth>820,t=now/1000;
+    for(let i=0;i<N;i++){const r=R[i],n=i%112,s=slot[i];
+      const ea=Math.max(0,Math.min(1,(A-(net.urut[n]*.5+r[0]*.5)*.35)/.65));
+      const eb=Math.max(0,Math.min(1,(Z-((s.b%12)/11*.5+s.k/s.n*.35+r[0]*.15)*.25)/.75));
+      if(ea<=0)SISA[n]+=n<44?.2:.25;
+      if(eb>=1)NAIK[s.b]+=1/s.n;
+      ADA[i]=ea>=1&&eb<=0?1:0;
+      if(!terbang)continue;
+      const diA=ea>0&&ea<1,e=diA?ea:eb;
+      if(!diA&&(ea<1||eb<=0||eb>=1)){mesh.setMatrixAt(i,M.compose(V.set(0,0,0),I,S.setScalar(0)));continue}
+      let ta,la,ba,sx,sy,bu,far,jd;
+      const j=i*3,jatuh=cube.turun[i];
+      layar(cube,cube.letak[j],cube.letak[j+1],cube.letak[j+2],diA?b:a);
+      qt.setFromAxisAngle(P.set(.6,.3,.74).normalize(),jatuh*(i%7+1));
+      if(diA){const p=net.titik[n];layar(net,p.x,p.y,p.z,a);qa.copy(net.q);qb.copy(cube.q).multiply(qt);
+        ta=.27*a.k;sx=sy=.38*b.k;bu=1-sm(.3,.7,e);far=tA;jd=jA;c1.copy(net.warna(n));c2.copy(CUBE).lerp(HOT,jatuh);la=lebar?w*.86:w-10;ba=lebar?26:5}
+      else{const lap=Math.ceil(s.n/4),tg=Math.max(.03,mm[s.b]/700*5.2),hh=tg/lap,col=s.b%12,x=(col-5.5)*1.12+(s.k%2-.5)*.36,z=(s.b>11?-.75:.75)+((s.k>>1)%2-.5)*.36;
+        layar(hujan,x,((s.k>>2)+.5)*hh,z,b);qa.copy(cube.q).multiply(qt);qb.copy(hujan.q);
+        ta=.38*a.k;sx=.36*b.k;sy=hh*b.k;bu=0;far=tB;jd=jB;c1.copy(CUBE).lerp(HOT,jatuh);c2.copy(s.b>11?INK:WHITE);la=lebar?w*.5:w-10;ba=lebar?15:5}
+      const f=Math.min(1,e/.78),y=e<.78?mix(a.y,jd,f*(.55+.45*f)):mix(jd,b.y,sm(.78,1,e)),L=Math.min(sm(0,.26,e),1-sm(.76,1,e)),jalur=la+(r[1]-.5)*2*ba+Math.sin(y*.012+t*.8+r[2]*2)*ba*.35;
+      const x=mix(mix(a.x,b.x,sm(.3,.7,e)),jalur,L),kecil=(lebar?6:3.4)+r[2]*(lebar?5:2.2),u=sm(.7,1,e);
+      const ux=mix(mix(ta,sx,u),kecil,L),uy=mix(mix(ta,sy,u),kecil,L);
+      Q.copy(qa).slerp(qb,sm(.1,1,e)).multiply(qt.setFromAxisAngle(U,(1-Math.cos(e*Math.PI*2))*(1+r[1]*2)));
+      mesh.setMatrixAt(i,M.compose(V.set(x,-y,mix(a.z,b.z,e)),Q,S.set(ux,uy,ux)));bulat.array[i]=bu;
+      mesh.setColorAt(i,diA?C.copy(c1).lerp(c2,sm(far-30,far+50,y)):C.copy(c1).lerp(CUBE,sm(far-60,far,y)).lerp(c2,sm(.74,.9,e)))}
+    for(let i=0;i<24;i++)if(!isi[i])NAIK[i]=Z>=.9?1:0;else if(NAIK[i]>.999)NAIK[i]=1;
+    net.go();cube.go();hujan.go();
+    if(terbang){mesh.instanceMatrix.needsUpdate=bulat.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;gl.render(sc,o)}
+    else if(aktif){aktif=false;cv.style.display='none'}
+    if(terbang||A!==wa||Z!==wb)jalan()};
+  const jalan=()=>{if(!raf){if(performance.now()-last>200)last=performance.now();raf=requestAnimationFrame(frame)}};
+  addEventListener('scroll',jalan,{passive:true});addEventListener('resize',jalan);wake.push(jalan);setTimeout(jalan,60);
+}catch(e){SISA.fill(1);ADA.fill(1);NAIK.fill(1);LEPAS.v=0;mulai=true;miss=akhir;cube.go()}
 }catch(e){document.body.classList.add('flat');self.jatuh=null}
 
 // Bola keahlian
@@ -314,6 +400,8 @@ if(G){gsap.set(pic,{rotationX:4,rotationY:-12});
   const rx=gsap.quickTo(pic,'rotationX',{duration:.5,ease:'power3'}),ry=gsap.quickTo(pic,'rotationY',{duration:.5,ease:'power3'});
   tilt.addEventListener('pointermove',e=>{const r=tilt.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*22);rx((.5-(e.clientY-r.top)/r.height)*16)});
   tilt.addEventListener('pointerleave',()=>{rx(4);ry(-12)})}
+
+if(G)gsap.from('#jalan i',{scaleY:0,duration:.9,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#jalan',start:'top 75%',once:true}});
 
 const menu=[...document.querySelectorAll('nav a')],where=()=>{let cur='';for(const a of menu){const r=document.querySelector(a.hash).getBoundingClientRect();if(r.top<innerHeight*.45)cur=a.hash}
   if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)cur='#kontak';menu.forEach(a=>a.hash===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
